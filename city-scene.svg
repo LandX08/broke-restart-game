@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+<rect width="1200" height="720" fill="#F8D99B"/><circle cx="980" cy="120" r="70" fill="#FFD77A"/>
+<path d="M0 390L120 270 230 390 340 220 470 390 600 250 760 390 900 210 1080 390 1200 280V720H0Z" fill="#C9D9C3"/>
+<path d="M0 440L150 330 290 440 430 310 600 440 760 300 930 440 1080 320 1200 420V720H0Z" fill="#A7C49C"/>
+<rect y="520" width="1200" height="200" fill="#E9B875"/><path d="M0 590H1200M0 670H1200" stroke="#D99B63" stroke-width="8"/>
+<g stroke="#4E4A48" stroke-width="9" stroke-linejoin="round"><rect x="90" y="330" width="190" height="190" rx="12" fill="#F2B66D"/><path d="M75 330L185 255 295 330Z" fill="#E86F51"/><rect x="125" y="395" width="48" height="125" fill="#9BC5C7"/><rect x="205" y="390" width="45" height="65" fill="#9BC5C7"/>
+<rect x="870" y="300" width="220" height="220" rx="12" fill="#F0C66E"/><path d="M850 300L980 215 1110 300Z" fill="#6D9F78"/><rect x="915" y="390" width="55" height="130" fill="#9BC5C7"/><rect x="1010" y="370" width="45" height="70" fill="#9BC5C7"/></g>
+<text x="600" y="110" text-anchor="middle" font-family="sans-serif" font-size="42" font-weight="700" fill="#4E4A48">小城 · 新的一天</text>
+</svg>
